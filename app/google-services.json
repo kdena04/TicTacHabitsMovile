@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "468564786001",
+    "project_id": "tictachabits",
+    "storage_bucket": "tictachabits.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468564786001:android:a7ca22beff54266a287170",
+        "android_client_info": {
+          "package_name": "com.example.habitstracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArWpNLIC1kk7gEdXwzKCw40GcvOFSFHZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468564786001:android:d588d846b1defe80287170",
+        "android_client_info": {
+          "package_name": "com.example.tictachabitss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArWpNLIC1kk7gEdXwzKCw40GcvOFSFHZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468564786001:android:1993d14cbc03c277287170",
+        "android_client_info": {
+          "package_name": "com.example.tictachabitssmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArWpNLIC1kk7gEdXwzKCw40GcvOFSFHZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
